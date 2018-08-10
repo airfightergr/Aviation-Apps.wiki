@@ -22,7 +22,7 @@ When you will return to the menu page, from any other page, the values you have 
 
 This page allows you do some useful conversions, such barometric pressure, altitude etc.
 
-On the top of the page (just below the title) is a clock showing the LOCAL and ZULU time. 
+On the top of the page (just below the title) is a clock is showing the LOCAL and ZULU time. 
 
 ![](https://i.imgur.com/4GhRDFG.png) ![](https://i.imgur.com/FKFY0rS.png)
 
