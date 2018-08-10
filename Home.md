@@ -36,11 +36,11 @@ Weather page allows you to get the current METAR for the airport you want.
 
 ![](https://i.imgur.com/X5g3jdq.png) ![](https://i.imgur.com/QrYDUa3.png)
 
-When the page will load (left image above), user should press the download button to start downloading the METAR data file. A pop up dialogue will inform you about the downloading of the metar data. 
+When the page will load (first image above), user should press the download button to start downloading the METAR data file. A pop up dialogue will inform you about the downloading of the metar data. 
 
 ![Pop alert](https://i.imgur.com/dr9sEmV.png)
 
-You can select to "Download" or "Cancel". You need at least one recent download, so you can access the latest METARs. Subsequent searches do not require to download again the file. After download has been finished (right image above), enter the airport ICAO code into the text field and press enter to get the METAR displayed.
+You can select to "Download" or "Cancel". You need at least one recent download, so you can access the latest METARs. Subsequent searches do not require to download again the file. After download has been finished (second image above), enter the airport ICAO code into the text field and press enter to get the METAR displayed.
 
 If you need to search for another airport, go to main menu and return to weather. _(Subject to change in the next release)_
 
