@@ -4,7 +4,9 @@ _**ATTENTION**:This app is intended to be used by virtual pilots. Do not use thi
 
 The scope of this application is to have in hand a bunch of utilities that you might need when performing a flight.
 
-Currently the application is not complete. Wiki will be updated as new features, changes, fixes, etc. when will be deployed.
+Currently the application is not complete. Wiki will be updated as new features, changes, fixes, etc. when will be deployed. Images shown below were taken from CoronaLabs simulator. What you will see might slightly vary, depending on you OS version.
+
+_**This wiki reflects changes up to v.0.2.0.d (10 August 2018).**_
 
 ***
 
@@ -32,11 +34,15 @@ Enter the value(s) to the respective text fields and press enter to get the resu
 
 Weather page allows you to get the current METAR for the airport you want. 
 
-![](https://i.imgur.com/X5g3jdq.png)      ![](https://i.imgur.com/QrYDUa3.png)
+![](https://i.imgur.com/X5g3jdq.png) ![](https://i.imgur.com/QrYDUa3.png)
 
-When the page will load, and in order to be able to search for the current METAR, a small file usually much less than 3 MB, must be downloaded. A pop up dialogue will inform you about the downloading of the metar data. 
+When the page will load (left image above), user should press the download button to start downloading the METAR data file. A pop up dialogue will inform you about the downloading of the metar data. 
 
-Enter the airport ICAO code into the text field and press enter to get the METAR displayed.
+![Pop alert](https://i.imgur.com/dr9sEmV.png)
+
+You can select to "Download" or "Cancel". You need at least one recent download, so you can access the latest METARs. Subsequent searches do not require to download again the file. After download has been finished (right image above), enter the airport ICAO code into the text field and press enter to get the METAR displayed.
+
+If you need to search for another airport, go to main menu and return to weather. _(Subject to change in the next release)_
 
 ***
 
