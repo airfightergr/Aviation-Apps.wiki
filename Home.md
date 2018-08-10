@@ -54,4 +54,5 @@ For now that's all. In the future, this will read coordinates from you flight si
 
 * X-Plane interaction support will be added. Unknown for other simulators.
 * More utilities will be added, like Top-Of-Descend (TOD) calculation, or crosswind component calculation, etc.
-* Currently will be available only for Android (6.0+ should work fine). For iOS is something I would like to do, but since Apple requires a yearly fee of $99 to be a developer. So, there is a though, to keep this app free, to add banners for ads. 
+* Currently will be available only for Android (6.0+ should work fine). For iOS is something I would like to do, but since Apple requires a yearly fee of $99 to be a developer. So, there is a though, to keep this app free, to add banners for ads.
+* Possibility for native Windows and MacOS application in the (far-far) future! 
