@@ -24,7 +24,7 @@ This page allows you do some useful conversions, such barometric pressure, altit
 
 On the top of the page (just below the title) is a clock is showing the LOCAL and ZULU time. 
 
-![](https://flic.kr/p/28UamX6) ![](https://i.imgur.com/FKFY0rS.png)
+![](https://farm2.staticflickr.com/1889/43253474195_b08d8e5766_k.jpg) ![](https://i.imgur.com/FKFY0rS.png)
 
 Enter the value(s) to the respective text fields and press enter to get the result. Return to Menu button will return you to the menu page and clear the text boxes.
 
