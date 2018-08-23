@@ -6,7 +6,7 @@ The scope of this application is to have in hand a bunch of utilities that you m
 
 Currently the application is not complete. Wiki will be updated as new features, changes, fixes, etc. when will be deployed. Images shown below were taken from CoronaLabs simulator. What you will see might slightly vary, depending on you OS version.
 
-_**This wiki reflects changes up to v.0.2.0.d (10 August 2018).**_
+_**This wiki reflects changes up to v.0.2.2.a (22 August 2018).**_
 
 ***
 
@@ -14,7 +14,7 @@ _**This wiki reflects changes up to v.0.2.0.d (10 August 2018).**_
 ## **MENU PAGE** 
 This is the top or initial page of the application, let you select the utility you want. Each utility will open on it's own page.
 
-![](https://i.imgur.com/v5tvZMB.png)
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/main_menu.jpg)
 
 When you will return to the menu page, from any other page, the values you have entered in that page, will be reseted.
 ***
@@ -24,9 +24,11 @@ This page allows you do some useful conversions, such barometric pressure, altit
 
 On the top of the page (just below the title) is a clock is showing the LOCAL and ZULU time. 
 
-![](https://farm2.staticflickr.com/1889/43253474195_b08d8e5766_k.jpg) ![](https://i.imgur.com/FKFY0rS.png)
 
 Enter the value(s) to the respective text fields and press enter to get the result. Return to Menu button will return you to the menu page and clear the text boxes.
+
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/conv_empty.jpg) 
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/conv_full.jpg)
 
 ***
 
@@ -34,23 +36,37 @@ Enter the value(s) to the respective text fields and press enter to get the resu
 
 Weather page allows you to get the current METAR for the airport you want. 
 
-![](https://i.imgur.com/X5g3jdq.png) ![](https://i.imgur.com/QrYDUa3.png)
-
 When the page will load (first image above), user should press the download button to start downloading the METAR data file. A pop up dialogue will inform you about the downloading of the metar data. 
 
-![Pop alert](https://i.imgur.com/dr9sEmV.png)
+![Pop alert](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/weather_alert.jpg)
 
-You can select to "Download" or "Cancel". You need at least one recent download, so you can access the latest METARs. Subsequent searches do not require to download again the file. After download has been finished (second image above), enter the airport ICAO code into the text field and press enter to get the METAR displayed.
+You can select to "Download" or "Cancel". You need at least one recent download, so you can access the latest METARs. Subsequent searches do not require to download again the file. 
 
-If you need to search for another airport, go to main menu and return to weather. _(Subject to change in the next release)_
+The download will start and you will see a percentage download progress being displayed.
+
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/weather_88perc.jpg)
+
+When the file is fully downloaded, the message will read "Download finished".
+
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/weather_finished.jpg) 
+
+Now, you can enter the desired airport ICAO code and press enter get the current METAR.
+
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/weather_kjfk.jpg) 
+
+If you want to check other METARs, type in the text box the ICAO code you want and press enter.
 
 ***
 
 ## **MOVING MAP**
 
-Currently this page will read your GPS coordinates and display the coordinates a map centered at those coordinates. 
+When you tap on the Moving Map button, you will be asked to allow access this device location, so can display the map centered at your location.
 
-![](https://i.imgur.com/1QRKeoX.png)
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/map_alert_LOC.jpg)
+
+Currently this page will read your GPS coordinates and display the coordinates and a map centered at those coordinates. 
+
+![](https://raw.githubusercontent.com/airfightergr/Aviation-Apps/master/wiki_images/map_display.jpg)
 
 For now that's all. In the future, this will read coordinates from you flight simulator (X-Plane support will be available for sure) and could be used as moving map. In the (far) future, probably might read your flight plan and display path lines, etc.
 
