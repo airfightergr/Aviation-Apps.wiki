@@ -6,7 +6,7 @@ The scope of this application is to have in hand a bunch of utilities that you m
 
 Currently the application is not complete. Wiki will be updated as new features, changes, fixes, etc. when will be deployed. Images shown below were taken from CoronaLabs simulator. What you will see might slightly vary, depending on you OS version.
 
-_**This wiki reflects changes up to v.0.2.2.a (22 August 2018).**_
+# The Application has changed completely and the old wiki below is now invalid. Will be updated soon!
 
 ***
 
